@@ -47,7 +47,7 @@ Each chapter sends a short quarterly update.
 
 ## Together
 
-Projects are global, and chapters share results, kits and lessons. An annual OASA Summit is planned, starting in Northern Virginia, with demos, grand challenges and talks.
+Projects are global, and chapters share results, kits and lessons. An annual OASA Summit is planned, with demos, grand challenges and talks.
 
 ## No makerspace nearby?
 

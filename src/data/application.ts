@@ -39,7 +39,7 @@ export const youthOpen = site.membership.youthOpen;
 const allFields: Field[] = [
   { name: 'name', label: 'Name', kind: 'text', required: true, max: 120, autocomplete: 'name' },
   { name: 'email', label: 'Email', kind: 'email', required: true, max: 254, autocomplete: 'email', hint: 'We use this to reply about your application.' },
-  { name: 'city_state', label: 'City and state', kind: 'text', required: true, max: 120, hint: 'For example: Reston, VA' },
+  { name: 'city_state', label: 'City and state', kind: 'text', required: true, max: 120, hint: 'For example: Denver, CO' },
   { name: 'nearest_chapter', label: 'Nearest chapter', kind: 'text', max: 120, hint: 'If you know one. Leave it blank if not.' },
   {
     name: 'age_group', label: 'Age group', kind: 'radio', required: true, max: 8,
